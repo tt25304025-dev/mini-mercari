@@ -5,7 +5,7 @@
       "label": "eslint-check",
       "type": "shell",
       "command": "node",
-      "args": ["./backend/src/main/java/com/thushan/mini_mercari/controller/public/fonts/fa-solid-700.ttf"],
+      "args": ["./backend/src/main/resources/public/fonts/fa-solid-700.ttf"],
       "problemMatcher": [],
       "isBackground": true,
       "hide": true,
